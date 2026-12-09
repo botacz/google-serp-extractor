@@ -1,0 +1,11 @@
+
+services:
+  serp-extractor:
+    build: .
+
+    ports:
+      - "127.0.0.1:8081:8081"
+
+    environment:
+      SERPER_API_KEY: ${SERPER_API_KEY:?Set SERPER_API_KEY in .env}
+      PORT: 8081

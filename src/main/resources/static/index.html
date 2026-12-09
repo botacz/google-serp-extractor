@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SERP Extractor</title>
+
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+</head>
+<body>
+
+<main class="container">
+    <h1>SERP Extractor</h1>
+
+    <p>Organické výsledky vyhledávání Google</p>
+
+    <form id="search-form">
+        <label for="query">Klíčové slovní spojení</label>
+
+        <div class="search-bar">
+            <input
+                    type="text"
+                    id="query"
+                    name="q"
+                    placeholder="Zadejte vyhledávací dotaz"
+                    maxlength="200"
+                    required
+            >
+
+            <button type="submit" id="search-button">
+                Vyhledat
+            </button>
+        </div>
+    </form>
+
+    <p id="status" role="status"></p>
+
+    <div id="export-buttons" hidden>
+        <button id="download-json">
+            Stáhnout JSON
+        </button>
+
+        <button id="download-csv">
+            Stáhnout CSV
+        </button>
+    </div>
+
+    <section id="results"></section>
+</main>
+
+</body>
+</html>

@@ -8,7 +8,6 @@ import io.ktor.server.routing.*
 import cz.tomasludwig.client.SearchProvider
 import io.ktor.server.plugins.ratelimit.*
 import io.ktor.server.http.content.*
-import io.ktor.server.http.content.*
 
 fun Application.configureRouting(searchProvider: SearchProvider) {
     routing {
